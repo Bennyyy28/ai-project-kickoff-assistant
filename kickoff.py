@@ -23,11 +23,11 @@ def infer_target_user(idea: str) -> str:
     lowered = idea.lower()
     user_patterns = [
         (r"\bstudents?\b", "Students"),
-        (r"\bteachers?\b|\beducators?\b|professors?\b", "Educators"),
-        (r"\bdevelopers?\b|engineers?\b", "Developers"),
-        (r"\bfounders?\b|startups?\b", "Startup founders"),
-        (r"\bproject managers?\b|pms?\b", "Project managers"),
-        (r"\bwriters?\b|creators?\b", "Content creators"),
+        (r"\bteachers?\b|\beducators?\b|\bprofessors?\b", "Educators"),
+        (r"\bdevelopers?\b|\bengineers?\b", "Developers"),
+        (r"\bfounders?\b|\bstartups?\b", "Startup founders"),
+        (r"\bproject managers?\b|\bpms?\b", "Project managers"),
+        (r"\bwriters?\b|\bcreators?\b", "Content creators"),
         (r"\bsmall businesses?\b", "Small business owners"),
     ]
 
@@ -68,7 +68,7 @@ def build_packet_fields(idea: str) -> dict[str, str]:
     return {
         "project_name": project_name,
         "idea": idea,
-        "objective": f"Turn the idea into a small, useful v1 that can be run locally and explained clearly.",
+        "objective": "Turn the idea into a small, useful v1 that can be run locally and explained clearly.",
         "target_user": target_user,
         "problem": f"{target_user} may have a real workflow need, but the raw idea needs sharper scope before implementation.",
         "mvp_scope": "\n".join(

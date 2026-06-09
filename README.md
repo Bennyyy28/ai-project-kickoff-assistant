@@ -4,6 +4,7 @@ A small Python CLI that turns a messy project idea into a structured Markdown ki
 
 The project is intentionally simple and demo-friendly:
 
+- Requires Python 3.8+ and no dependencies
 - Python standard library only
 - No API calls
 - No database
@@ -52,3 +53,7 @@ See [examples/sample_output.md](examples/sample_output.md).
 ## Validation
 
 See [docs/VALIDATION.md](docs/VALIDATION.md).
+
+## License
+
+MIT License. See [LICENSE](LICENSE).
