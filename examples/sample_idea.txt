@@ -1,0 +1,1 @@
+Build an AI tool that helps students summarize lectures and create study plans.
